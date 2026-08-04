@@ -1,0 +1,47 @@
+split,category_id,category_name,annotation_count,image_count
+train,0,"shirt, blouse",6161,6115
+train,1,"top, t-shirt, sweatshirt",16548,16176
+train,2,sweater,1494,1485
+train,3,cardigan,1107,1101
+train,4,jacket,7833,7742
+train,5,vest,719,717
+train,6,pants,12414,12347
+train,7,shorts,2756,2745
+train,8,skirt,5046,5034
+train,9,coat,3124,3085
+train,10,dress,18739,18666
+train,11,jumpsuit,922,922
+train,12,cape,152,152
+train,13,glasses,4855,4848
+train,14,hat,2518,2514
+train,15,"headband, head covering, hair accessory",3470,2984
+train,16,tie,1457,1455
+train,17,glove,1385,757
+train,18,watch,3389,3373
+train,19,belt,6851,6667
+train,20,leg warmer,112,61
+train,21,"tights, stockings",4326,2202
+train,22,sock,2582,1445
+train,23,shoe,46374,23954
+train,24,"bag, wallet",7217,6907
+train,25,scarf,1374,1362
+train,26,umbrella,135,134
+train,27,hood,1226,1216
+train,28,collar,10159,9801
+train,29,lapel,5972,5885
+train,30,epaulette,874,507
+train,31,sleeve,59448,29465
+train,32,pocket,27179,13174
+train,33,neckline,34258,33160
+train,34,buckle,3300,3101
+train,35,zipper,7991,4123
+train,36,applique,3529,1687
+train,37,bead,5084,1755
+train,38,bow,528,391
+train,39,flower,1367,713
+train,40,fringe,588,356
+train,41,ribbon,274,233
+train,42,rivet,4893,1762
+train,43,ruffle,2407,1722
+train,44,sequin,929,371
+train,45,tassel,335,93

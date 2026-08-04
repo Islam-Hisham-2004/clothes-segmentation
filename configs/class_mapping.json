@@ -1,0 +1,61 @@
+{
+  "selected_classes": [
+    {
+      "target_id": 1,
+      "target_name": "top",
+      "source_category_ids": [0, 1],
+      "source_category_names": [
+        "shirt, blouse",
+        "top, t-shirt, sweatshirt"
+      ]
+    },
+    {
+      "target_id": 2,
+      "target_name": "jacket",
+      "source_category_ids": [4],
+      "source_category_names": ["jacket"]
+    },
+    {
+      "target_id": 3,
+      "target_name": "pants",
+      "source_category_ids": [6],
+      "source_category_names": ["pants"]
+    },
+    {
+      "target_id": 4,
+      "target_name": "shorts",
+      "source_category_ids": [7],
+      "source_category_names": ["shorts"]
+    },
+    {
+      "target_id": 5,
+      "target_name": "skirt",
+      "source_category_ids": [8],
+      "source_category_names": ["skirt"]
+    },
+    {
+      "target_id": 6,
+      "target_name": "coat",
+      "source_category_ids": [9],
+      "source_category_names": ["coat"]
+    },
+    {
+      "target_id": 7,
+      "target_name": "dress",
+      "source_category_ids": [10],
+      "source_category_names": ["dress"]
+    },
+    {
+      "target_id": 8,
+      "target_name": "shoe",
+      "source_category_ids": [23],
+      "source_category_names": ["shoe"]
+    },
+    {
+      "target_id": 9,
+      "target_name": "bag",
+      "source_category_ids": [24],
+      "source_category_names": ["bag, wallet"]
+    }
+  ]
+}

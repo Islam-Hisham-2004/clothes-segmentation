@@ -1,0 +1,10 @@
+split,category_id,category_name,annotation_count,image_count,average_instances_per_image,average_bbox_area_percent,average_polygon_points,small_objects,medium_objects,large_objects
+val,1,top,579,547,1.059,9.337,81.86,15,123,441
+val,2,jacket,183,179,1.022,16.769,120.0,0,6,177
+val,3,pants,314,313,1.003,10.602,84.02,0,15,299
+val,4,shorts,106,106,1.0,4.633,67.23,1,35,70
+val,5,skirt,162,162,1.0,10.201,66.63,2,11,149
+val,6,coat,104,103,1.01,21.849,128.1,0,1,103
+val,7,dress,508,506,1.004,21.501,118.29,0,5,503
+val,8,shoe,1566,804,1.948,0.798,30.03,356,1162,48
+val,9,bag,214,205,1.044,4.876,53.6,7,119,88

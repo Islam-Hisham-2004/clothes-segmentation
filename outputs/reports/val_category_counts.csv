@@ -1,0 +1,47 @@
+split,category_id,category_name,annotation_count,image_count
+val,0,"shirt, blouse",102,102
+val,1,"top, t-shirt, sweatshirt",477,463
+val,2,sweater,21,21
+val,3,cardigan,12,12
+val,4,jacket,183,179
+val,5,vest,22,21
+val,6,pants,314,313
+val,7,shorts,106,106
+val,8,skirt,162,162
+val,9,coat,104,103
+val,10,dress,508,506
+val,11,jumpsuit,21,21
+val,12,cape,5,5
+val,13,glasses,130,130
+val,14,hat,74,74
+val,15,"headband, head covering, hair accessory",109,105
+val,16,tie,3,3
+val,17,glove,31,18
+val,18,watch,84,82
+val,19,belt,164,159
+val,20,leg warmer,14,7
+val,21,"tights, stockings",122,62
+val,22,sock,87,51
+val,23,shoe,1566,804
+val,24,"bag, wallet",214,205
+val,25,scarf,48,48
+val,26,umbrella,5,5
+val,27,hood,32,32
+val,28,collar,218,208
+val,29,lapel,135,132
+val,30,epaulette,14,7
+val,31,sleeve,1442,742
+val,32,pocket,541,288
+val,33,neckline,929,895
+val,34,buckle,67,64
+val,35,zipper,194,105
+val,36,applique,61,28
+val,37,bead,107,33
+val,38,bow,6,5
+val,39,flower,37,6
+val,40,fringe,30,11
+val,41,ribbon,9,5
+val,42,rivet,143,55
+val,43,ruffle,76,59
+val,44,sequin,13,7
+val,45,tassel,39,7

@@ -1,0 +1,5 @@
+image_name,category,removed_annotation,kept_annotation,removed_area,kept_area,containment
+c525edbed1a468fa57e5ad691f1490b0.jpg,jacket,17813,17812,2406,18866,1.0
+a2b8b3d606ee6cae3e4ad7d299c2c308.jpg,top,47225,47226,901,64395,1.0
+77baf33970aae5940b2157356dee1f5c.jpg,top,49150,49151,169,60732,1.0
+2645d84a17aaad6df76fde13d68e2458.jpg,top,58882,58881,97,7633,1.0

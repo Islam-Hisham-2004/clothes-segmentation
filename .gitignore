@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+Fashionpedia-Dataset/
+outputs/Fashionpedia-v1-COCO/
+outputs/Fashionpedia-v2-COCO/
+outputs/Fashionpedia-v1-YOLO-Seg/
+outputs/Fashionpedia-v1-YOLO-Seg-Sample/
+outputs/Fashionpedia-v1-YOLO-Seg-Fixed-Sample/
+outputs/Fashionpedia-v2-YOLO-Seg/
+outputs/Fashionpedia-v2-YOLO-Seg-Sample/
+
+# Model weights and training artifacts
+models/
+runs/
+weights/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Large archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Logs
+*.log
+
+# Temporary Office files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+
+
+outputs/filtered_coco/

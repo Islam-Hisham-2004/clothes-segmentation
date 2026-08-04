@@ -1,0 +1,10 @@
+split,category_id,category_name,annotation_count,image_count,average_instances_per_image,average_bbox_area_percent,average_polygon_points,small_objects,medium_objects,large_objects
+train,1,top,22709,21817,1.041,17.775,81.42,569,4229,17911
+train,2,jacket,7833,7742,1.012,22.834,119.05,12,119,7702
+train,3,pants,12414,12347,1.005,11.763,79.18,18,368,12028
+train,4,shorts,2756,2745,1.004,7.487,64.62,52,662,2042
+train,5,skirt,5046,5034,1.002,12.475,64.79,10,230,4806
+train,6,coat,3124,3085,1.013,29.205,132.33,4,19,3101
+train,7,dress,18739,18666,1.004,27.266,117.51,31,135,18573
+train,8,shoe,46374,23954,1.936,0.891,31.14,9203,35387,1784
+train,9,bag,7217,6907,1.045,4.791,50.77,222,3890,3105
