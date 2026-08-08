@@ -1,4 +1,7 @@
+# ============================================================
 # Python
+# ============================================================
+
 __pycache__/
 *.py[cod]
 *.pyd
@@ -8,61 +11,126 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
+
+# ============================================================
 # Virtual environments
+# ============================================================
+
 .venv/
 venv/
 env/
 
+
+# ============================================================
 # IDE and OS files
+# ============================================================
+
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 desktop.ini
 
+
+# ============================================================
 # Environment variables and secrets
+# ============================================================
+
 .env
 .env.*
 !.env.example
 
+
+# ============================================================
 # Jupyter
+# ============================================================
+
 .ipynb_checkpoints/
 
-# Raw and processed datasets
+
+# ============================================================
+# Raw dataset
+# ============================================================
+
 Fashionpedia-Dataset/
+
+
+# ============================================================
+# Generated / processed datasets
+# ============================================================
+
 outputs/Fashionpedia-v1-COCO/
 outputs/Fashionpedia-v2-COCO/
+
 outputs/Fashionpedia-v1-YOLO-Seg/
 outputs/Fashionpedia-v1-YOLO-Seg-Sample/
 outputs/Fashionpedia-v1-YOLO-Seg-Fixed-Sample/
+
 outputs/Fashionpedia-v2-YOLO-Seg/
 outputs/Fashionpedia-v2-YOLO-Seg-Sample/
 
-# Model weights and training artifacts
-models/
-runs/
-weights/
-checkpoints/
+outputs/filtered_coco/
+
+
+# ============================================================
+# Keep useful reports and evaluation outputs
+# ============================================================
+
+# outputs/reports/ is intentionally tracked
+# outputs/evaluation/ is intentionally tracked
+# outputs/validation_samples/ is intentionally tracked
+
+# Ignore generated runtime inference results
+outputs/inference/
+outputs/camera_inference/
+
+
+# ============================================================
+# Model weights
+# ============================================================
+
+# Ignore common training checkpoints
 *.pt
 *.pth
 *.onnx
 *.engine
 
+# But include the final trained model
+!models/
+!models/best.pt
+
+
+# ============================================================
+# Training artifacts
+# ============================================================
+
+runs/
+weights/
+checkpoints/
+
+
+# ============================================================
 # Large archives
+# ============================================================
+
 *.zip
 *.rar
 *.7z
 *.tar
 *.tar.gz
 
+
+# ============================================================
 # Logs
+# ============================================================
+
 *.log
 
+
+# ============================================================
 # Temporary Office files
+# ============================================================
+
 ~$*.docx
 ~$*.xlsx
 ~$*.pptx
-
-
-
-outputs/filtered_coco/
